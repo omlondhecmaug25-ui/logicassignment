@@ -1,0 +1,15 @@
+class Positive{
+int a=5;
+
+
+
+public static void main(String[] args){
+if(a>0){
+System.out.println("it is a positive number");
+}
+else{
+System.out.println("it is not a positive number");
+}
+
+}
+}
